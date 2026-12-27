@@ -1,0 +1,9 @@
+# Query: menu.html
+# ContextLines: 1
+
+1 result - 1 file
+
+about.html:
+  63              <p>احجز طاولتك أو اطلب ديلفري، وإحنا علينا الباقي.</p>
+  64:             <a href= /restaurant/menu.php class="btn">شوف المنيو</a>
+  65              <a href="contact.html" class="btn btn-light">احجز أو اطلب</a>

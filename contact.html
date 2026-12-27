@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم بلدنا | حجز وطلب</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">مطعم بلدنا</a>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="menu.php">المنيو</a></li>
+                <li><a href="about.html">عن المطعم</a></li>
+                <li><a href="contact.html">حجز وتواصل</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>احجز أو اطلب ديلفري</h1>
+            <p>اختار نوع الطلب وعبي بياناتك، وبنأكد معك بالتلفون.</p>
+        </section>
+
+        <section>
+            <form id="orderForm" action="booking.php" method="post">
+                <p>نوع الطلب:</p>
+                <label>
+                    <input type="radio" name="type" value="حجز" checked>
+                    حجز طاولة بالمطعم
+                </label>
+                <label>
+                    <input type="radio" name="type" value="ديلفري">
+                    ديلفري للبيت
+                </label>
+
+                <label>الاسم الكامل</label>
+                <input type="text" id="name" name="name" placeholder="مثال: أحمد محمد" required>
+
+                <label>رقم التلفون</label>
+                <input type="tel" name="phone" placeholder="0599-000-000" required>
+
+                <label>عدد الأشخاص (للحجز)</label>
+                <input type="number" name="people" min="1" max="20" placeholder="مثال: 4">
+
+                <label>العنوان (للديلفري)</label>
+                <input type="text" name="address" placeholder="الحي والشارع وأقرب علامة">
+
+                <label>شو بدك تطلب؟</label>
+                <textarea name="details" placeholder="مثال: سندويش شاورما دبل عدد 2، وصحن مشكل مشاوي"></textarea>
+
+                <label>ملاحظات</label>
+                <textarea name="notes" placeholder="مثال: بدون بصل، أو التوصيل بعد ساعة"></textarea>
+
+                <button type="submit" class="btn">ابعت الطلب</button>
+            </form>
+        </section>
+
+        <section class="info">
+            <p>🕐 يومياً من 10 صباحاً لـ 12 بالليل</p>
+            <p>📍 غزة - شارع عمر المختار</p>
+            <p>📞 للحجز: 0599-000-000</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>مطعم بلدنا - جميع الحقوق محفوظة</p>
+    </footer>
+
+</body>
+</html>
